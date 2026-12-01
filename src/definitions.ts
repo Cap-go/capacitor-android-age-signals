@@ -1,5 +1,3 @@
-import type { PermissionState } from '@capacitor/core';
-
 /**
  * Capacitor interface for retrieving Play Age Signals.
  *
@@ -196,10 +194,3 @@ export enum ErrorCode {
    */
   InternalError = 'INTERNAL_ERROR',
 }
-
-/**
- * @deprecated Permissions are not required for this plugin.
- *
- * @since 0.0.1
- */
-export type AgeSignalsPermissionState = PermissionState;
