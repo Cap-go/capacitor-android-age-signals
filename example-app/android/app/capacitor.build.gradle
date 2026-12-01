@@ -9,7 +9,6 @@ android {
 
 dependencies {
     implementation project(':capgo-capacitor-android-age-signals')
-    implementation project(':capgo-capacitor-updater')
 
 }
 
