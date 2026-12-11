@@ -1,0 +1,20 @@
+{
+  "selfRepo": "Cap-go/capacitor-android-age-signals",
+  "selfPlugin": "@capgo/capacitor-android-age-signals",
+  "peers": [
+    {
+      "peerRepo": "Cap-go/capacitor-age-range",
+      "peerBranch": "main",
+      "peerPlugin": "@capgo/capacitor-age-range",
+      "role": "subset",
+      "sharedScope": [
+        "Android Google Play Age Signals API integration"
+      ],
+      "outOfScope": [
+        "iOS Apple DeclaredAgeRange API and cross-platform abstraction"
+      ],
+      "lastReviewedPeerSha": "fd70829b396dbb65054845aff3c865333a84c838",
+      "recordedAt": "2026-12-11T12:00:00.000Z"
+    }
+  ]
+}
