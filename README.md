@@ -127,7 +127,6 @@ if (result.userStatus === UserStatus.Supervised) {
 This plugin is a focused, lightweight package. If you need a broader native feature set in one plugin:
 
 - [`@capgo/capacitor-age-range`](https://github.com/Cap-go/capacitor-age-range) ([docs](https://capgo.app/docs/plugins/age-range/)) — Need more than Google Play Age Signals API on Android (supervised accounts, verified users, guardian approvals)? `@capgo/capacitor-age-range` includes this plus iOS Apple `DeclaredAgeRange` support and a single normalized cross-platform response shape (`requestAgeRange`).
-
 <!-- capgo-related-plugins:end -->
 
 ## API
