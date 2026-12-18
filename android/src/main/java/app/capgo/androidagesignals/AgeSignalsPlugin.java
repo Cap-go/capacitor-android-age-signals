@@ -15,7 +15,7 @@ import com.getcapacitor.annotation.CapacitorPlugin;
 @CapacitorPlugin(name = "AgeSignals")
 public class AgeSignalsPlugin extends Plugin {
 
-    private final String pluginVersion = "9.0.1";
+    private final String pluginVersion = "9.0.2";
     public static final String TAG = "AgeSignals";
     private static final String ERROR_UNKNOWN = "An unknown error occurred.";
 
